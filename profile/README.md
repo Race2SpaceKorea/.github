@@ -1,28 +1,35 @@
-<a href="https://www.race2space.kr/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Race2SpaceKorea/.github/main/profile/brand/r2sk-color-white-text.png">
-    <img src="https://raw.githubusercontent.com/Race2SpaceKorea/.github/main/profile/brand/r2sk-color-black-text.png" alt="Race 2 Space Korea" width="205">
-  </picture>
-</a>
+[![Race 2 Space Korea. Student rocket propulsion competition. Cutaway of the test stand with the thrust table on the left, two tanks in the center and the pressure panel on the right.](https://raw.githubusercontent.com/Race2SpaceKorea/.github/main/profile/brand/competition.png)](https://www.race2space.kr/)
 
-[**Race 2 Space Korea**](https://www.race2space.kr/) is an international student rocket propulsion competition in Korea.
+# Race 2 Space Korea
 
-## [R2SK Test Stand](https://github.com/Race2SpaceKorea/r2sk-test-stand)
+An international student rocket propulsion competition in Korea.
 
-[![Cutaway of the containerized stand. The thrust table is on the left, the tank bay is in the center and the pressure panel is on the right.](https://raw.githubusercontent.com/Race2SpaceKorea/r2sk-test-stand/v0.1.0/docs/images/cutaway-R.jpg)](https://github.com/Race2SpaceKorea/r2sk-test-stand/blob/v0.1.0/docs/guide.md#stand-layout)
+**[Competition website](https://www.race2space.kr/) · [Race 2 Space UK](https://race2space.org.uk/) · [Open hardware](https://github.com/Race2SpaceKorea/r2sk-test-stand)**
 
-**Left to right** · [Thrust table and shield](https://github.com/Race2SpaceKorea/r2sk-test-stand/blob/v0.1.0/docs/guide.md#shield-table-and-drawings) · [Tank bay](https://github.com/Race2SpaceKorea/r2sk-test-stand/blob/v0.1.0/docs/guide.md#tank-bay-and-service-aisle) · [Pressure panels](https://github.com/Race2SpaceKorea/r2sk-test-stand/blob/v0.1.0/docs/guide.md#pressure-panel-options)
+## Explore the test stand
 
-[**Visual guide**](https://github.com/Race2SpaceKorea/r2sk-test-stand/blob/v0.1.0/docs/guide.md) · [**3D explorer**](https://github.com/Race2SpaceKorea/r2sk-test-stand/releases/download/v0.1.0/r2sk-v0.1.0-explorer.html) · [**CAD and PDF**](https://github.com/Race2SpaceKorea/r2sk-test-stand/releases/tag/v0.1.0)
+**[Illustrated guide](https://github.com/Race2SpaceKorea/r2sk-test-stand/blob/v0.2.0/docs/guide.md#stand-layout) · [100-page concept](https://github.com/Race2SpaceKorea/r2sk-test-stand/releases/download/v0.2.0/r2sk-v0.2.0-concept.pdf) · [3D explorer](https://github.com/Race2SpaceKorea/r2sk-test-stand/releases/download/v0.2.0/r2sk-v0.2.0-explorer.html)**
 
-### Follow one signal
+| [Main valve · FB47W](https://github.com/Race2SpaceKorea/r2sk-test-stand/blob/v0.2.0/docs/guide.md#valve-assemblies) | [Pressure panel · Solenoid option](https://github.com/Race2SpaceKorea/r2sk-test-stand/blob/v0.2.0/docs/guide.md#pressure-panel-options) |
+| --- | --- |
+| [![IPA valve body and actuator](https://raw.githubusercontent.com/Race2SpaceKorea/r2sk-test-stand/v0.2.0/docs/images/fuel-valve-R.jpg)](https://github.com/Race2SpaceKorea/r2sk-test-stand/blob/v0.2.0/docs/guide.md#installed-valves) | [![Recessed panel with two banks of three solenoids](https://raw.githubusercontent.com/Race2SpaceKorea/r2sk-test-stand/v0.2.0/docs/images/station-S.jpg)](https://github.com/Race2SpaceKorea/r2sk-test-stand/blob/v0.2.0/docs/guide.md#pressure-panel-options) |
 
-Open the downloaded HTML file. Choose **Signals**, search for **J03** and select **LOADCELL-1**. The red lead connects the load cell to the shield. The blue lead continues to the rack at **M12-20**.
+Save the explorer HTML file and open it in a browser. In **Assemblies**, search for **AW1299** to inspect the valve. In **Signals**, search for **J03** and select **LOADCELL-1** to follow the cable to the rack.
 
-[![Selected load cell path through the shield to the instrument rack](https://raw.githubusercontent.com/Race2SpaceKorea/r2sk-test-stand/v0.1.0/docs/images/trace.png)](https://github.com/Race2SpaceKorea/r2sk-test-stand/blob/v0.1.0/docs/guide.md#signal-tracing)
+[![The J03 signal path in the offline 3D explorer. Red marks the field lead and blue marks the lead to the rack.](https://raw.githubusercontent.com/Race2SpaceKorea/r2sk-test-stand/v0.2.0/docs/images/trace.png)](https://github.com/Race2SpaceKorea/r2sk-test-stand/blob/v0.2.0/docs/guide.md#signal-tracing)
 
-[Shield jacks](https://github.com/Race2SpaceKorea/r2sk-test-stand/blob/v0.1.0/hardware/signals/panel.csv) · [Cable routes](https://github.com/Race2SpaceKorea/r2sk-test-stand/blob/v0.1.0/hardware/signals/cables.csv) · [Rack positions](https://github.com/Race2SpaceKorea/r2sk-test-stand/blob/v0.1.0/hardware/signals/rack.csv)
+### Engineering files
 
----
+| Find | Open or download |
+| --- | --- |
+| Manuals and drawings | [Engineering library](https://github.com/Race2SpaceKorea/r2sk-test-stand/tree/v0.2.0/docs/engineering) · [Assembly manual](https://github.com/Race2SpaceKorea/r2sk-test-stand/releases/download/v0.2.0/r2sk-v0.2.0-assembly.pdf) |
+| Models | [Stand STEP](https://github.com/Race2SpaceKorea/r2sk-test-stand/releases/download/v0.2.0/r2sk-v0.2.0-step.zip) · [Valve STEP](https://github.com/Race2SpaceKorea/r2sk-test-stand/releases/download/v0.2.0/r2sk-v0.2.0-valves.zip) · [CAD sources and limits](https://github.com/Race2SpaceKorea/r2sk-test-stand/blob/v0.2.0/docs/cad.md) |
+| Piping and instrumentation | [Eight diagrams](https://github.com/Race2SpaceKorea/r2sk-test-stand/tree/v0.2.0/docs/pid) · [Offline P&ID editor](https://github.com/Race2SpaceKorea/r2sk-test-stand/releases/download/v0.2.0/r2sk-v0.2.0-pid.html) |
 
-**v0.1.0** · Concept design for review only. No fabrication or operating approval. [Credit and reuse](https://github.com/Race2SpaceKorea/r2sk-test-stand/blob/v0.1.0/NOTICE)
+**[Stand v0.2.0 · Rev AW](https://github.com/Race2SpaceKorea/r2sk-test-stand/releases/tag/v0.2.0)** · [Source](https://github.com/Race2SpaceKorea/r2sk-test-stand/tree/v0.2.0/hardware) · [Contribute](https://github.com/Race2SpaceKorea/r2sk-test-stand/blob/main/CONTRIBUTING.md) · [Report an issue](https://github.com/Race2SpaceKorea/r2sk-test-stand/issues/new/choose)
+
+Concept design for review. No fabrication or operating approval. [Credit and reuse](https://github.com/Race2SpaceKorea/r2sk-test-stand/blob/v0.2.0/NOTICE)
+
+## Contact
+
+**Hyunsoo Yoo** · [hyunsoo@race2space.kr](mailto:hyunsoo@race2space.kr) · [@mind874](https://github.com/mind874) · [LinkedIn](https://www.linkedin.com/in/hyunsoorocket/)
